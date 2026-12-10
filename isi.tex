@@ -454,84 +454,47 @@ Dokumentasi visual pada lampiran memperlihatkan instrumen, jumlah jawaban, dan s
 \clearpage
 \section*{Lampiran 4. Kode Python Analisis Data}
 
-Kode Python berikut memakai data berkode dengan kolom ID Responden, $X$, dan $Y$. Data disimpan sebagai \texttt{DataFrame} Pandas bernama \texttt{data}.
+Seluruh pipeline analisis data ditulis dalam Python 3 menggunakan NumPy, Pandas, SciPy, dan Statsmodels. Kode sumber tersedia di repository GitHub dan dapat dijalankan secara interaktif melalui Jupyter Notebook di Google Colab.
 
-\begingroup
-\singlespacing
-\hyphenpenalty=0
-\exhyphenpenalty=0
-\lstset{style=python-analisis}
-\newcommand{\SumberInferensi}{analisis/2026-12-01/lanjutan/analisis_inferensial.py}
+\subsection*{Repository Sumber}
 
-\subsection*{Pustaka Python}
+Kode Python lengkap untuk validasi data, analisis deskriptif, penaksiran parameter, pengujian hipotesis, regresi linier, dan diagnostik tersedia di:
 
-\begin{lstlisting}
-from collections import Counter
+\begin{center}
+\href{https://github.com/pangestuanton/tubes-probstat}{https://github.com/pangestuanton/tubes-probstat}
+\end{center}
 
-import numpy as np
-import pandas as pd
-from scipy import special, stats
-import statsmodels.api as sm
-from statsmodels.stats.diagnostic import het_breuschpagan, linear_reset
-\end{lstlisting}
+\noindent
+File-file utama:
+\begin{itemize}
+  \item \texttt{analisis/2026-12-01/src/analisis\_deskriptif.py} — Validasi dan statistika deskriptif
+  \item \texttt{analisis/2026-12-01/lanjutan/analisis\_inferensial.py} — Inferensi, pengujian, dan regresi
+  \item \texttt{analisis/2026-12-01/lanjutan/visualisasi.py} — Pembentukan grafik
+  \item \texttt{analisis/2026-12-01/lanjutan/generate\_perhitungan\_manual.py} — Generator workbook manual
+\end{itemize}
 
-\subsection*{Statistika Deskriptif}
+\subsection*{Notebook Interaktif}
 
-Fungsi \texttt{describe} menghitung ringkasan untuk satu variabel. Penghitung frekuensi \texttt{Counter} digunakan untuk menentukan semua nilai yang menjadi modus.
+Untuk menjalankan seluruh analisis secara interaktif tanpa instalasi lokal, gunakan Jupyter Notebook di Google Colab. Notebook mencakup semua perhitungan, visualisasi, dan verifikasi hasil:
 
-\lstinputlisting[firstline=152,lastline=173]{analisis/2026-12-01/src/analisis_deskriptif.py}
+\begin{center}
+\href{https://colab.research.google.com/}{https://colab.research.google.com/} → Upload \texttt{analisis\_lengkap\_colab.ipynb}
+\end{center}
 
-\subsection*{Penaksiran Parameter dan Pengujian Hipotesis}
+\noindent
+Atau buka notebook dari repository langsung (URL akan tersedia setelah upload ke Colab).
 
-Kode ini menghitung selang kepercayaan normal, Student-$t$, chi-kuadrat, dan \textit{bootstrap}. Rata-rata $Y$ diuji pada tiga arah. Uji $F$ dan Brown--Forsythe membandingkan penyebaran $Y$ pada dua kelompok yang dibentuk menurut median $X$.
+\subsection*{Dependencies}
 
-\lstinputlisting[firstline=20,lastline=129]{\SumberInferensi}
-
-\subsection*{Regresi Linier dan Diagnostik}
-
-Fungsi regresi menghitung garis kuadrat terkecil, uji kemiringan klasik dan HC3, prediksi, serta diagnostik residual dan pengamatan berpengaruh.
-
-\lstinputlisting[firstline=132,lastline=217]{\SumberInferensi}
-
-\subsection*{Distribusi Frekuensi}
-
-Fungsi \texttt{histogram} menghitung frekuensi $X$ dan $Y$ pada kelas selebar 10 jam.
-
-\lstinputlisting[firstline=227,lastline=246]{\SumberInferensi}
-
-\subsection*{Pembentukan Grafik}
-
-Grafik laporan dibuat dari dataset berkode dan keluaran numerik yang telah diverifikasi. Tidak ada identitas responden yang dibaca oleh fungsi visualisasi.
-
-\lstinputlisting{analisis/2026-12-01/lanjutan/visualisasi.py}
-
-\subsection*{Urutan Analisis}
-
-Urutan ini menjalankan fungsi-fungsi di atas dan menerapkan uji Shapiro--Wilk pada $X$, $Y$, $Y$ per kelompok, dan residual.
-
-\begin{lstlisting}
-summary = {name: describe(data[name]) for name in ("X", "Y")}
-ci = estimates(data, summary)
-tests = mean_tests(data["Y"])
-group, variance_test = group_tests(data)
-model, diagnostic, coordinates, qq = regression(data)
-hist = histogram(data)
-
-samples = {
-    "X": data["X"],
-    "Y": data["Y"],
-    "Y kelompok 1": data.loc[group.eq(1), "Y"],
-    "Y kelompok 2": data.loc[group.eq(2), "Y"],
-    "Residual": coordinates["residual"],
-}
-diagnostic["shapiro"] = []
-for name, values in samples.items():
-    result = stats.shapiro(values)
-    diagnostic["shapiro"].append(
-        dict(variable=name, n=len(values),
-             w=result.statistic, p_value=result.pvalue)
-    )
-\end{lstlisting}
+Analisis memerlukan Python 3.12+ dan paket berikut:
+\begin{verbatim}
+numpy==2.5.0
+pandas==3.0.3
+scipy==1.18.0
+statsmodels==0.15.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+\end{verbatim}
 
 \clearpage
 \section*{Lampiran 5. Uraian Perhitungan Manual}
@@ -539,5 +502,3 @@ for name, values in samples.items():
 Berikut adalah detail perhitungan manual seluruh analisis statistik menggunakan spreadsheet formula aktif. Versi interaktif online dapat diakses melalui \href{https://docs.google.com/spreadsheets/d/1kVgdLIj_-gXLNl2cdVMHzG69isBWxyDweFN3o4UNQts/edit?usp=sharing}{Google Sheets}.
 
 \includepdf[pages=-,fitpaper=true,pagecommand={}]{lampiran/perhitungan-manual.pdf}
-
-\endgroup
