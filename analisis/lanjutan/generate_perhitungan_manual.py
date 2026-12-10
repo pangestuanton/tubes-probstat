@@ -4,7 +4,7 @@ The workbook contains active formulas rather than copied analysis results.  The
 Python output is used only on the cross-validation sheet as an independent
 reference.  Run from the repository root:
 
-    python analisis/2026-12-01/lanjutan/generate_perhitungan_manual.py
+    python analisis/lanjutan/generate_perhitungan_manual.py
 """
 from __future__ import annotations
 
@@ -20,9 +20,9 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.page import PageMargins
 from openpyxl.worksheet.table import Table, TableStyleInfo
 
-ROOT = Path(__file__).resolve().parents[3]
-DATA_PATH = ROOT / "analisis/2026-12-01/data/data_bersih_anonim.csv"
-INFER_PATH = ROOT / "analisis/2026-12-01/lanjutan/hasil/inferensi.json"
+ROOT = Path(__file__).resolve().parents[2]
+DATA_PATH = ROOT / "analisis/data/data_bersih_anonim.csv"
+INFER_PATH = ROOT / "analisis/lanjutan/hasil/inferensi.json"
 OUT_PATH = ROOT / "lampiran/perhitungan-manual.xlsx"
 
 BLUE = "123B63"

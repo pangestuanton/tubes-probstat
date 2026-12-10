@@ -4,15 +4,54 @@ Paket ini memvalidasi kedua CSV survei dan menghitung statistika deskriptif dura
 
 ## Menjalankan program
 
-Gunakan Python 3.12.10 atau lingkungan yang kompatibel. Dari direktori utama repositori, jalankan:
+Gunakan Python 3.12+ atau lingkungan yang kompatibel. Dari direktori utama repositori, jalankan dalam urutan ini:
 
-```powershell
-python -m pip install -r analisis/2026-12-01/requirements.txt
-python analisis/2026-12-01/src/analisis_deskriptif.py
-python analisis/2026-12-01/tests/qa_deskriptif.py
+### 1. Install dependencies
+```bash
+python -m pip install -r analisis/requirements.txt
 ```
+Perintah ini hanya diperlukan jika dependensi belum tersedia.
 
-Perintah pertama hanya diperlukan jika dependensi belum tersedia. QA menggunakan `unittest` bawaan Python. Program menulis ulang keluaran tahap ini pada jalur yang sama; jalankan kembali QA setelah setiap eksekusi analisis. Program dapat dipanggil dari direktori mana pun karena jalur sumber dihitung relatif terhadap lokasi program. Tidak ada data contoh atau respons buatan yang ditambahkan.
+### 2. Jalankan analisis deskriptif
+```bash
+python analisis/src/analisis_deskriptif.py
+```
+Output: Dataset anonim, statistika deskriptif, validasi data, dokumentasi.
+
+### 3. Jalankan quality assurance
+```bash
+python analisis/tests/qa_deskriptif.py
+```
+QA menggunakan `unittest` bawaan Python. Jalankan setelah setiap eksekusi analisis.
+
+### 4. Jalankan analisis inferensial & regresi
+```bash
+python analisis/lanjutan/analisis_inferensial.py
+```
+Output: Penaksiran parameter, uji hipotesis, uji variansi, regresi, diagnostik.
+
+### 5. Generate tabel LaTeX untuk laporan
+```bash
+python analisis/lanjutan/tabel_laporan.py
+```
+Output: Perintah LaTeX untuk integrasi ke laporan (`tabel_laporan.tex`, `baris_sampel.tex`).
+
+### 6. Generate grafik PDF dan PNG
+```bash
+python analisis/lanjutan/visualisasi.py
+```
+Output: 7 grafik vektor PDF (`gambar/figure/`) dan PNG (`gambar/png/`).
+
+### 7. Generate workbook manual dengan formula
+```bash
+python analisis/lanjutan/generate_perhitungan_manual.py
+```
+Output: Spreadsheet XLSX dengan perhitungan aktif (`lampiran/perhitungan-manual.xlsx`).
+
+**Catatan:** 
+- Program dapat dipanggil dari direktori mana pun karena jalur sumber dihitung relatif terhadap lokasi program.
+- Tidak ada data contoh atau respons buatan yang ditambahkan.
+- Semua program menulis ulang keluaran pada jalur yang sama.
 
 ## Struktur dan keluaran
 
