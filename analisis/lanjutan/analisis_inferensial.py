@@ -22,7 +22,6 @@ DESCRIPTIVE = BASE.parent / "hasil/statistika_deskriptif.json"
 OUTPUT = BASE / "hasil"
 ID = "ID Responden"
 LEVELS = [(90, 0.10), (95, 0.05), (99, 0.01)]
-# Nilai pembanding final: tolok ukur hipotetis, bukan standar akademik resmi.
 BENCHMARK = 14
 BOOTSTRAP_DRAWS = 20_000
 SEED = 20261201

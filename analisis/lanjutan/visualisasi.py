@@ -1,10 +1,4 @@
-"""Buat tujuh grafik analisis dalam format PDF dan PNG.
-
-PDF vektor dipakai oleh laporan LaTeX, sedangkan PNG disimpan di folder
-khusus untuk pratinjau dan penggunaan umum. Sumber numerik hanya dataset
-pseudonim dan keluaran analisis terverifikasi; tidak ada identitas langsung
-responden yang dibaca atau diekspor.
-"""
+"""Buat tujuh grafik analisis dalam format PDF dan PNG."""
 
 from __future__ import annotations
 
@@ -25,8 +19,6 @@ FIGURES = BASE.parents[2] / "gambar/figure"
 PNG_FIGURES = BASE.parents[2] / "gambar/png"
 INFERENCE = OUTPUT / "inferensi.json"
 
-# Pengaturan yang stabil untuk PDF LaTeX: teks tetap vektor dan font sans-serif
-# tersedia lintas instalasi TeX/Linux.
 mpl.rcParams.update(
     {
         "figure.dpi": 150,
