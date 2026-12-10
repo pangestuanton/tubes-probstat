@@ -29,9 +29,9 @@ Istilah *pengaruh* dalam judul dianalisis sebagai hubungan statistik melalui reg
 
 ## Status pengerjaan
 
-Phase 1 sampai Phase 7 selesai. Laporan [PDF](main.pdf) memuat analisis 108 pasangan durasi dari mahasiswa aktif berbagai perguruan tinggi dan tabel pasangan berkode. Kode, hasil terperinci, pemeriksaan, dan perintah reproduksi tercantum dalam [catatan verifikasi](analisis/2026-12-01/lanjutan/catatan-verifikasi.md).
+Phase 1 sampai Phase 7 selesai. Laporan [PDF](main.pdf) memuat analisis 108 pasangan durasi dari mahasiswa aktif berbagai perguruan tinggi dan tabel pasangan berkode. Workbook telah selesai diedit manual dan terintegrasi sebagai Lampiran 5. Kode, hasil terperinci, pemeriksaan, dan perintah reproduksi tercantum dalam [catatan verifikasi](analisis/2026-12-01/lanjutan/catatan-verifikasi.md).
 
-Tujuh grafik analisis telah dibuat dalam format PDF vektor dan diintegrasikan ke laporan. Salinan raster seluruh grafik tersedia di folder khusus `gambar/png/`. Workbook `lampiran/perhitungan-manual.xlsx` tersedia untuk penyuntingan manual. Integrasi PDF workbook pada Lampiran 5 ditangguhkan sementara sampai penyuntingan selesai; `dist/` perlu dibuat ulang setelah versi workbook final tersedia.
+Tujuh grafik analisis telah dibuat dalam format PDF vektor dan diintegrasikan ke laporan. Salinan raster seluruh grafik tersedia di folder khusus `gambar/png/`. Workbook manual dengan 10 lembar telah diedit, dievaluasi LibreOffice, dan terintegrasi pada Lampiran 5. Paket pengumpulan final siap kirim berada di `dist/`.
 
 ## Alur pengerjaan tugas
 
@@ -73,9 +73,9 @@ Tahapan berikut mengikuti [spesifikasi tugas besar](docs/spek-tugas.pdf) dan ker
 | [docs/spek-tugas.pdf](docs/spek-tugas.pdf) | Ketentuan dan spesifikasi tugas besar. |
 | [main.pdf](main.pdf) | PDF hasil kompilasi laporan yang tersimpan di repositori. |
 | [lampiran/perhitungan-manual.xlsx](lampiran/perhitungan-manual.xlsx) | Dokumentasi uraian perhitungan berbasis spreadsheet dengan formula yang dapat diperiksa. |
-| [lampiran/perhitungan-manual.pdf](lampiran/perhitungan-manual.pdf) | Ekspor PDF workbook sementara; integrasinya ke Lampiran 5 ditangguhkan sampai penyuntingan manual selesai. |
+| [lampiran/perhitungan-manual.xlsx](lampiran/perhitungan-manual.xlsx) | Workbook manual dengan 10 lembar, 0 formula error, terintegrasi pada Lampiran 5 laporan. |
 | [analisis/2026-12-01/lanjutan/generate_perhitungan_manual.py](analisis/2026-12-01/lanjutan/generate_perhitungan_manual.py) | Generator workbook dari dataset anonim dan keluaran inferensial tervalidasi. |
-| [dist/](dist/) | Keluaran submission sebelumnya; perlu dibangun ulang setelah Lampiran 5 workbook selesai diedit manual. |
+| [dist/](dist/) | Paket pengumpulan final: dua PDF sesuai spesifikasi dan ZIP siap kirim. |
 | `.gitignore` | Mengecualikan folder `tmp/` dan berkas bantu kompilasi dari Git. |
 | `.gitattributes` | Menandai PDF dan PNG sebagai berkas biner. |
 
@@ -102,7 +102,7 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error -file-line-error main.t
 (cd presentasi && latexmk -xelatex -interaction=nonstopmode -halt-on-error slide.tex)
 ```
 
-Hasilnya adalah `main.pdf`. Untuk sementara, blok Lampiran 5 dan `\includepdf` dikomentari sehingga PDF workbook tidak dimasukkan ke laporan. Setelah workbook selesai diedit, ekspor ulang `lampiran/perhitungan-manual.pdf`, aktifkan kembali blok Lampiran 5 pada `isi.tex`, lalu kompilasi dan buat ulang isi `dist/`. Pemanggilan ulang XeLaTeX memperbarui sitasi, daftar isi, dan referensi silang setelah Biber memproses daftar pustaka.
+Hasilnya adalah `main.pdf` dengan Lampiran 5 terintegrasi. Pemanggilan ulang XeLaTeX memperbarui sitasi, daftar isi, dan referensi silang setelah Biber memproses daftar pustaka.
 
 ## Keluaran pengumpulan
 
@@ -111,4 +111,4 @@ Menurut spesifikasi, tugas dikumpulkan paling lambat **11 Desember 2026 pukul 23
 - `Laporan-Tubes-Probstat-RC - 3.pdf`: laporan lengkap setelah data dan analisis selesai.
 - `Slide-Probstat-RC - 3.pdf`: slide untuk presentasi sekitar 10 menit.
 
-Deck Beamer tersedia sebagai source `presentasi/slide.tex`, data makro yang dibuat dari keluaran inferensial `presentasi/slide_data.tex`, dan PDF hasil kompilasi. Arsip sebelumnya di `dist/` ditandai perlu dibangun ulang karena Lampiran 5 sedang menunggu penyuntingan workbook manual.
+Deck Beamer tersedia sebagai source `presentasi/slide.tex`, data makro yang dibuat dari keluaran inferensial `presentasi/slide_data.tex`, dan PDF hasil kompilasi. Paket final pengumpulan berada di `dist/` dan siap kirim.

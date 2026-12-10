@@ -17,23 +17,23 @@ Audit akhir mengacu pada `docs/spek-tugas.pdf` dan dilakukan pada 9 Desember 202
 | Regresi | Prediksi interpolasi dan ekstrapolasi | LULUS | Bab III §3.5; X=14 dan X=90 |
 | Regresi | Uji-t kemiringan pada kepercayaan 95% dan interpretasi | LULUS | Bab III §3.5; `diagnostik_regresi.pdf` |
 | Integrasi | Interpretasi terintegrasi dan keterbatasan kausalitas/generaliasi | LULUS | Bab III §3.6 dan Bab IV |
-| Struktur | Sampul, daftar isi, Bab I–IV, daftar pustaka, dan lampiran | MENUNGGU FINAL | Laporan sementara 48 halaman tanpa integrasi Lampiran 5; jumlah halaman final diverifikasi setelah workbook selesai diedit |
-| Lampiran | Data sampel, dokumentasi survei, kode Python, dan uraian perhitungan manual | MENUNGGU | Lampiran 1–4 tersedia; integrasi PDF workbook Lampiran 5 ditangguhkan untuk penyuntingan manual |
-| Spreadsheet | Formula aktif, evaluasi LibreOffice, tanpa error formula | MENUNGGU FINAL | `lampiran/perhitungan-manual.xlsx` tersedia untuk diedit; validasi terakhir sebelum penyuntingan tetap 2.155 formula dan 0 error |
+| Struktur | Sampul, daftar isi, Bab I–IV, daftar pustaka, dan lampiran | LULUS | Laporan 64 halaman termasuk Lampiran 5 |
+| Lampiran | Data sampel, dokumentasi survei, kode Python, dan uraian perhitungan manual | LULUS | Lampiran 1–5 tersedia; Lampiran 5 adalah PDF workbook manual 15 halaman |
+| Spreadsheet | Formula aktif, evaluasi LibreOffice, tanpa error formula | LULUS | `lampiran/perhitungan-manual.xlsx`; 10 lembar; 0 error formula |
 | Reproduksibilitas | Pipeline Python, dependencies, generator workbook, dan instruksi build | LULUS | README, `requirements.txt`, catatan verifikasi |
 | Privasi | Luaran final tidak memuat email, nama responden, atau NIM responden | LULUS | Pemeriksaan teks PDF; dataset analisis hanya ID berkode |
-| Pengumpulan | ZIP hanya memuat dua PDF dengan nama spesifikasi | TERTUNDA | Arsip sebelumnya valid, tetapi harus dibuat ulang setelah workbook manual final diintegrasikan kembali |
+| Pengumpulan | ZIP hanya memuat dua PDF dengan nama spesifikasi | LULUS | `dist/Tugas-Besar-Probstat-RC - 3.zip`; `unzip -t` lulus |
 
 ## Ringkasan QA
 
-Status submission saat ini **belum final** karena Lampiran 5 sengaja menunggu penyuntingan manual workbook. Setelah penyuntingan selesai, lakukan ekspor PDF, aktifkan kembali integrasi `pdfpages`, kompilasi laporan, dan buat ulang ZIP.
+Status submission sekarang **final** dan siap kirim. Workbook manual telah diedit dan terintegrasi sebagai Lampiran 5.
 
 - QA deskriptif: 9/9 pemeriksaan lulus.
 - Validasi silang workbook: 17/17 `LULUS`.
 - Selisih maksimum workbook terhadap Python: `2,503568×10⁻⁵`, dalam toleransi fungsi distribusi spreadsheet `10⁻⁴`.
-- Laporan sementara: PDF A4, 48 halaman tanpa PDF workbook Lampiran 5; versi final belum dibuat.
+- Laporan: PDF A4, 64 halaman (termasuk 15 halaman Lampiran 5).
 - Slide: PDF 16:9, 13 halaman.
 - ZIP: tepat 2 entri PDF; tidak memasukkan source code, workbook, dataset, atau CSV beridentitas.
 - Identitas final: Kelas RC, Kelompok 3, lima anggota.
 
-Peringatan nonfatal yang tersisa hanya `Underfull \hbox`/font warning pada bagian tertentu slide dan laporan sementara; tidak ada error LaTeX atau PDF rusak. Packaging final menunggu workbook selesai diedit dan Lampiran 5 diaktifkan kembali.
+Peringatan nonfatal yang tersisa hanya `Underfull \hbox`/font warning pada bagian tertentu slide dan laporan; tidak ada error LaTeX atau PDF rusak. Paket final siap kirim.
