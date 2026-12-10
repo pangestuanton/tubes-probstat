@@ -452,60 +452,72 @@ Dokumentasi visual pada lampiran memperlihatkan instrumen, jumlah jawaban, dan s
 \endgroup
 
 \clearpage
+\clearpage
 \section*{Lampiran 4. Kode Python Analisis Data}
 
-Seluruh pipeline analisis data ditulis dalam Python 3 menggunakan NumPy, Pandas, SciPy, dan Statsmodels. Kode sumber tersedia di repository GitHub dan dapat dijalankan menggunakan VSCode atau terminal Python lokal.
+Kode Python berikut berisi implementasi lengkap seluruh pipeline analisis data dari validasi, statistika deskriptif, inferensi, hingga visualisasi. Kode dijalankan menggunakan Python 3.12+ dengan dependencies yang tertera pada Lampiran sebelumnya.
 
-\subsection*{Repository Sumber}
+\lstset{
+    style=python-warna,
+    firstnumber=1,
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    frame=single,
+    framesep=2mm,
+    framerule=0.5pt,
+    rulecolor=\color{gray},
+    backgroundcolor=\color{white},
+    breaklines=true,
+    captionpos=b,
+    belowcaptionskip=5pt
+}
 
-Kode Python lengkap untuk validasi data, analisis deskriptif, penaksiran parameter, pengujian hipotesis, regresi linier, dan diagnostik tersedia di:
+\subsection*{1. Analisis Deskriptif (\texttt{analisis\_deskriptif.py})}
 
-\begin{center}
-\href{https://github.com/pangestuanton/tubes-probstat}{https://github.com/pangestuanton/tubes-probstat}
-\end{center}
+File ini menangani validasi dua ekspor CSV survei, normalisasi format, dan perhitungan statistika deskriptif lengkap.
 
-\noindent
-File-file utama dalam urutan eksekusi:
-\begin{itemize}
-  \item \texttt{analisis/src/analisis\_deskriptif.py} — Validasi data dan statistika deskriptif
-  \item \texttt{analisis/tests/qa\_deskriptif.py} — Quality assurance dan verifikasi (unittest)
-  \item \texttt{analisis/lanjutan/analisis\_inferensial.py} — Inferensi, uji hipotesis, dan regresi
-  \item \texttt{analisis/lanjutan/tabel\_laporan.py} — Generate tabel LaTeX untuk laporan
-  \item \texttt{analisis/lanjutan/visualisasi.py} — Generate 7 grafik PDF dan PNG
+\lstinputlisting[language=Python, caption={Validasi data dan statistika deskriptif}, label={lst:deskriptif}]{analisis/src/analisis_deskriptif.py}
 
-\end{itemize}
+\subsection*{2. Quality Assurance (\texttt{qa\_deskriptif.py})}
 
-\subsection*{Menjalankan Analisis Lokal}
+Unit tests untuk memverifikasi kebenaran perhitungan statistika deskriptif.
 
-Dari direktori utama repository, jalankan program dalam urutan di atas menggunakan Python 3.12+:
+\lstinputlisting[language=Python, caption={Quality assurance untuk statistika deskriptif}, label={lst:qa}]{analisis/tests/qa_deskriptif.py}
 
+\subsection*{3. Analisis Inferensial (\texttt{analisis\_inferensial.py})}
+
+Implementasi penaksiran parameter, pengujian hipotesis, uji variansi, regresi linier, dan diagnostik.
+
+\lstinputlisting[language=Python, caption={Inferensi statistik dan regresi linier}, label={lst:inferensial}]{analisis/lanjutan/analisis_inferensial.py}
+
+\subsection*{4. Generator Tabel Laporan (\texttt{tabel\_laporan.py})}
+
+Kode untuk menghasilkan tabel-tabel LaTeX terformat dari hasil analisis.
+
+\lstinputlisting[language=Python, caption={Generator tabel LaTeX untuk laporan}, label={lst:tabel}]{analisis/lanjutan/tabel_laporan.py}
+
+\subsection*{5. Visualisasi (\texttt{visualisasi.py})}
+
+Pembuatan grafik vektor PDF dan raster PNG untuk seluruh analisis.
+
+\lstinputlisting[language=Python, caption={Generator visualisasi grafik analisis}, label={lst:visualisasi}]{analisis/lanjutan/visualisasi.py}
+
+\subsection*{Dependencies dan Cara Menjalankan}
+
+Pastikan dependencies terinstall:
 \begin{verbatim}
-python -m pip install -r analisis/requirements.txt
+pip install -r analisis/requirements.txt
+\end{verbatim}
+
+Jalankan dalam urutan:
+\begin{verbatim}
 python analisis/src/analisis_deskriptif.py
 python analisis/tests/qa_deskriptif.py
 python analisis/lanjutan/analisis_inferensial.py
 python analisis/lanjutan/tabel_laporan.py
 python analisis/lanjutan/visualisasi.py
-
 \end{verbatim}
 
-Program dapat dipanggil dari direktori mana pun karena jalur sumber dihitung relatif terhadap lokasi program. QA menggunakan \texttt{unittest} bawaan Python dan harus dijalankan setelah setiap eksekusi analisis deskriptif.
-
-\subsection*{Dependencies}
-
-Analisis memerlukan Python 3.12+ dan paket berikut:
-\begin{verbatim}
-numpy==2.5.0
-pandas==3.0.3
-scipy==1.18.0
-statsmodels==0.15.0
-matplotlib==3.11.2
-seaborn==0.13.2
-openpyxl==3.1.5
-pymupdf==1.28.2
-\end{verbatim}
-
-\clearpage
 \section*{Lampiran 5. Uraian Perhitungan Manual}
 
 Berikut adalah detail perhitungan manual seluruh analisis statistik menggunakan spreadsheet formula aktif. Versi interaktif online dapat diakses melalui \href{https://docs.google.com/spreadsheets/d/1kVgdLIj_-gXLNl2cdVMHzG69isBWxyDweFN3o4UNQts/edit?usp=sharing}{Google Sheets}.
