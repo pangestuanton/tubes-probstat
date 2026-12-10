@@ -42,11 +42,7 @@ python analisis/lanjutan/visualisasi.py
 ```
 Output: 7 grafik vektor PDF (`gambar/figure/`) dan PNG (`gambar/png/`).
 
-### 7. Generate workbook manual dengan formula
-```bash
-python analisis/lanjutan/generate_perhitungan_manual.py
-```
-Output: Spreadsheet XLSX dengan perhitungan aktif (`lampiran/perhitungan-manual.xlsx`).
+
 
 **Catatan:** 
 - Program dapat dipanggil dari direktori mana pun karena jalur sumber dihitung relatif terhadap lokasi program.

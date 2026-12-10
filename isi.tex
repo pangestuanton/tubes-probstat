@@ -385,7 +385,7 @@ Empat kesimpulan berikut menjawab rumusan masalah berdasarkan hasil analisis ter
   \caption[]{\JudulTabelSampel}\label{tab:data_mentah}\\
   \endlastfoot
   \noalign{\addcontentsline{lot}{table}{\protect\numberline{\thetable}\JudulTabelSampel}}
-  \input{analisis/2026-12-01/lanjutan/hasil/baris_sampel}
+  \input{analisis/lanjutan/hasil/baris_sampel}
 \end{longtable}
 \endgroup
 
@@ -472,7 +472,7 @@ File-file utama dalam urutan eksekusi:
   \item \texttt{analisis/lanjutan/analisis\_inferensial.py} — Inferensi, uji hipotesis, dan regresi
   \item \texttt{analisis/lanjutan/tabel\_laporan.py} — Generate tabel LaTeX untuk laporan
   \item \texttt{analisis/lanjutan/visualisasi.py} — Generate 7 grafik PDF dan PNG
-  \item \texttt{analisis/lanjutan/generate\_perhitungan\_manual.py} — Generate workbook XLSX dengan formula aktif
+
 \end{itemize}
 
 \subsection*{Menjalankan Analisis Lokal}
@@ -486,7 +486,7 @@ python analisis/tests/qa_deskriptif.py
 python analisis/lanjutan/analisis_inferensial.py
 python analisis/lanjutan/tabel_laporan.py
 python analisis/lanjutan/visualisasi.py
-python analisis/lanjutan/generate_perhitungan_manual.py
+
 \end{verbatim}
 
 Program dapat dipanggil dari direktori mana pun karena jalur sumber dihitung relatif terhadap lokasi program. QA menggunakan \texttt{unittest} bawaan Python dan harus dijalankan setelah setiap eksekusi analisis deskriptif.
