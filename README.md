@@ -63,4 +63,3 @@ xelatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
 Kompilasi menghasilkan `main.pdf` dari sumber LaTeX, tabel dan grafik analisis yang tersedia, serta PDF perhitungan manual.
-# tubes-probstat
