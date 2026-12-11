@@ -1,0 +1,247 @@
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{config}[2026/08/22 Template Makalah PPKn FKIP Unila]
+
+% Margin halaman.
+\RequirePackage[
+  a4paper,
+  left=4cm,
+  right=3cm,
+  top=3cm,
+  bottom=3cm
+]{geometry}
+
+% Font dan spasi paragraf.
+\RequirePackage{fontspec}
+\setmainfont{Times New Roman}
+
+\RequirePackage{setspace}
+\RequirePackage{etoolbox}
+\RequirePackage{indentfirst}
+\RequirePackage[none]{hyphenat}
+
+\onehalfspacing
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.2cm}
+\setlength{\emergencystretch}{3em}
+
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\tolerance=2000
+
+\sloppy
+
+% Hindari baris tunggal di batas halaman.
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=10000
+\interlinepenalty=0
+\RequirePackage{needspace}
+% Sisakan ruang agar judul tidak terpisah dari awal isi.
+\pretocmd{\section}{\Needspace{5.5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{4.5\baselineskip}}{}{}
+\raggedbottom
+
+\RequirePackage{graphicx}
+\RequirePackage{caption}
+
+\graphicspath{{gambar/}}
+
+\newcommand{\GambarAnalisis}[3]{%
+  \begin{figure}[!htbp]
+    \centering
+    \IfFileExists{gambar/figure/#1}{%
+      \includegraphics[width=.94\linewidth,height=.43\textheight,keepaspectratio]{gambar/figure/#1}%
+    }{%
+      \fbox{\parbox[c][2.65cm][c]{.90\linewidth}{\centering Gambar belum tersedia}}%
+    }
+    \caption{#2}\label{#3}
+  \end{figure}%
+}
+
+\AtBeginEnvironment{quote}{\onehalfspacing}
+\AtBeginEnvironment{quotation}{\onehalfspacing}
+\AtBeginEnvironment{verse}{\onehalfspacing}
+\AtBeginEnvironment{tabular}{\onehalfspacing}
+\AtBeginEnvironment{tabular*}{\onehalfspacing}
+\AtBeginEnvironment{abstract}{\onehalfspacing}
+
+\captionsetup{
+  font={onehalfspacing},
+  labelfont=bf
+}
+
+\RequirePackage{titlesec}
+
+\RequirePackage{tocloft}
+
+\RequirePackage{enumitem}
+
+\RequirePackage{xurl}
+
+\RequirePackage{csquotes}
+
+\RequirePackage[
+  backend=biber,
+  style=apa,
+  sorting=nyt,
+  sortcites=true
+]{biblatex}
+
+\RequirePackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  allcolors=black,
+  urlcolor=blue,
+  pdfencoding=auto
+}
+
+\urlstyle{same}
+
+\renewcommand{\contentsname}{DAFTAR ISI}
+\renewcommand{\figurename}{Gambar}
+\renewcommand{\tablename}{Tabel}
+
+\renewcommand{\thechapter}{\Roman{chapter}}
+
+\renewcommand{\thesection}{\arabic{chapter}.\arabic{section}}
+
+\renewcommand{\thesubsection}{\arabic{chapter}.\arabic{section}.\arabic{subsection}}
+
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+
+% Format judul bab dan subbab.
+\titleformat{\chapter}[display]
+  {\onehalfspacing\normalfont\normalsize\bfseries\centering}
+  {BAB \thechapter}
+  {0pt}
+  {\MakeUppercase}
+
+\titlespacing*{\chapter}
+  {0pt}
+  {-0.65cm}
+  {1.20\baselineskip}
+
+\titleformat{name=\chapter,numberless}[block]
+  {\onehalfspacing\normalfont\normalsize\bfseries\centering}
+  {}
+  {0pt}
+  {\MakeUppercase}
+
+\titlespacing*{name=\chapter,numberless}
+  {0pt}
+  {-0.65cm}
+  {1.20\baselineskip}
+
+\titleformat{\section}
+  {\onehalfspacing\normalfont\normalsize\bfseries}
+  {\thesection}
+  {0.6em}
+  {}
+
+\titlespacing*{\section}
+  {0pt}
+  {1.0\baselineskip}
+  {0.15\baselineskip}
+
+\titleformat{\subsection}
+  {\onehalfspacing\normalfont\normalsize\bfseries}
+  {\thesubsection}
+  {0.6em}
+  {}
+
+\titlespacing*{\subsection}
+  {0pt}
+  {0.8\baselineskip}
+  {0.15\baselineskip}
+
+
+% Tampilan daftar isi.
+\setlength{\cftbeforetoctitleskip}{0pt}
+\setlength{\cftaftertoctitleskip}{0.3\baselineskip}
+
+\makeatletter
+
+\renewcommand{\@cftmaketoctitle}{%
+  \vspace*{\cftbeforetoctitleskip}%
+  {%
+    \centering
+    \normalfont
+    \normalsize
+    \bfseries
+    \contentsname
+    \par
+  }%
+  \vspace*{\cftaftertoctitleskip}%
+}
+
+\makeatother
+
+\renewcommand{\cftchapfont}{\normalfont\normalsize\bfseries}
+
+\renewcommand{\cftchappagefont}{\normalfont\normalsize\bfseries}
+
+\renewcommand{\cftsecfont}{\normalfont\normalsize}
+
+\renewcommand{\cftsecpagefont}{\normalfont\normalsize}
+
+\renewcommand{\cftsubsecfont}{\normalfont\normalsize}
+
+\renewcommand{\cftsubsecpagefont}{\normalfont\normalsize}
+
+\renewcommand{\cftdotsep}{1}
+
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
+
+\renewcommand{\cftchappresnum}{BAB~}
+\renewcommand{\cftchapaftersnum}{\space}
+
+% Baris lanjutan daftar isi sejajar dengan awal judul, bukan nomornya.
+\setlength{\cftchapindent}{0em}
+\setlength{\cftchapnumwidth}{4.8em}
+
+\setlength{\cftsecindent}{1.6em}
+\setlength{\cftsecnumwidth}{3.4em}
+
+% Inden sub-subbab = inden subbab + lebar kotak nomor subbab.
+\setlength{\cftsubsecindent}{5.0em}
+\setlength{\cftsubsecnumwidth}{4.2em}
+
+% Jarak antarbab dan sebelum daftar pustaka ditambahkan lewat addtocontents.
+\setlength{\cftbeforechapskip}{0pt}
+
+\setlength{\cftbeforesecskip}{0pt}
+\setlength{\cftbeforesubsecskip}{0pt}
+
+\setlist[enumerate]{
+  label=\arabic*.,
+  leftmargin=1.25cm,
+  labelsep=0.55cm,
+  itemsep=0pt,
+  topsep=0.25\baselineskip,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+\setlist[itemize]{
+  leftmargin=1.25cm,
+  itemsep=0pt,
+  topsep=0.25\baselineskip,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+% Format daftar pustaka.
+\setlength{\bibhang}{1.27cm}
+\renewcommand*{\bibfont}{\onehalfspacing\normalsize}
+\setlength{\bibitemsep}{\baselineskip}
+
+\pagestyle{plain}

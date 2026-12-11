@@ -1,0 +1,458 @@
+\chapter{PENDAHULUAN}
+
+\section{Latar Belakang}
+
+Bermain game dan belajar mandiri menggunakan sebagian waktu mahasiswa di luar kegiatan perkuliahan terjadwal. Jadwal kuliah, tenggat tugas, dan kegiatan di luar kampus membuat alokasi waktu berbeda antarindividu. \textcite{mufid2020kecanduan} menemukan hubungan antara kecanduan game daring dan manajemen waktu pada mahasiswa Fakultas Kedokteran Universitas Lampung. Survei ini mengukur kedua durasi pada mahasiswa dari berbagai perguruan tinggi.
+
+Penelitian ini meminta mahasiswa melaporkan total durasi bermain game dan belajar mandiri selama tujuh hari terakhir. Periode tujuh hari mencakup hari kerja dan akhir pekan, ketika jadwal kuliah dan kesempatan melakukan kegiatan lain dapat berbeda. Total mingguan juga mencakup kegiatan yang terkumpul pada beberapa hari saja, misalnya waktu belajar menjelang tenggat tugas. Kedua variabel memiliki satuan yang sama, yaitu jam/7 hari, sehingga setiap pasangan jawaban menggambarkan alokasi waktu pada periode yang sebanding. Durasi yang dilaporkan menggambarkan pekan pengamatan masing-masing dan dapat berubah pada pekan lain.
+
+Kedua kegiatan menggunakan waktu yang terbatas, tetapi arah hubungannya perlu diperiksa melalui data. Durasi bermain yang lebih panjang dapat disertai waktu belajar yang lebih pendek atau lebih panjang. Dua mahasiswa dengan jam bermain yang sama pun dapat memiliki waktu belajar berbeda karena jadwal tugasnya berbeda. Dalam penelitian ini, regresi linier sederhana digunakan untuk menilai arah dan kekuatan hubungan kedua durasi. Istilah ``pengaruh'' pada judul digunakan secara operasional untuk menyebut hubungan statistik, bukan hubungan sebab-akibat. Penafsiran kemiringan garis mempertimbangkan bahwa survei mencatat durasi yang dilaporkan dalam keadaan sehari-hari.
+
+Perbandingan variansi menyoroti keragaman waktu belajar di dalam kelompok durasi bermain. Dua kelompok dapat memiliki rata-rata waktu belajar yang berdekatan, tetapi salah satunya dapat memuat mahasiswa dengan durasi belajar yang jauh lebih beragam. Penelitian ini merangkum kedua durasi, menaksir rata-rata dan variansinya, menguji rata-rata belajar terhadap tolok ukur hipotetis, serta membandingkan variansi waktu belajar antarkelompok.
+
+\clearpage
+\section{Rumusan Masalah}
+
+Berdasarkan konteks penggunaan waktu mahasiswa tersebut, penelitian ini mengajukan empat pertanyaan.
+
+\begin{enumerate}
+  \item Bagaimana sebaran kedua durasi dan selang rata-rata serta variansinya pada tingkat kepercayaan 90\% dan 95\%?
+  \item Bagaimana hasil uji rata-rata waktu belajar terhadap tolok ukur hipotetis $\mu_0=14$ jam/7 hari untuk tiga arah uji pada tingkat kepercayaan 90\%, 95\%, dan 99\%?
+  \item Apakah variansi waktu belajar mandiri berbeda antara dua kelompok yang dibentuk menurut durasi bermain game?
+  \item Bagaimana arah dan kekuatan hubungan linier kedua durasi, prediksi waktu belajar, serta kaitan regresi dengan hasil pengujian lain?
+\end{enumerate}
+
+\section{Tujuan Penelitian}
+
+Penelitian ini menetapkan empat tujuan untuk menjawab pertanyaan tentang sebaran durasi, perbandingan kelompok, dan hubungan kedua variabel.
+
+\begin{enumerate}
+  \item Mendeskripsikan kedua durasi serta menaksir rata-rata dan variansinya.
+  \item Menguji rata-rata waktu belajar pada tiga arah dan tingkat kepercayaan.
+  \item Membandingkan variansi waktu belajar antarkelompok durasi bermain.
+  \item Menguji kemiringan regresi, memberi contoh prediksi, dan menafsirkan model bersama hasil analisis lain.
+\end{enumerate}
+
+\addtocontents{toc}{\protect\addvspace{\baselineskip}}
+\chapter{METODOLOGI}
+
+\section{Data dan Variabel}
+
+\subsection{Definisi Operasional}
+
+Unit pengamatan adalah seorang mahasiswa aktif. Survei meminta responden melaporkan dua durasi dalam satuan jam/7 hari.
+\begin{enumerate}
+  \item Variabel penjelas $X$ adalah total durasi bermain game selama tujuh hari terakhir.
+  \item Variabel respons $Y$ adalah total waktu belajar mandiri selama tujuh hari terakhir.
+\end{enumerate}
+Kedua variabel berskala rasio dan dapat memuat pecahan jam. Nilai nol berarti responden melaporkan tidak melakukan kegiatan tersebut dalam periode pengamatan. Durasi bermain dipilih sebagai variabel penjelas karena bermain dan belajar memerlukan alokasi waktu dalam periode yang sama.
+
+\subsection{Populasi, Sampel, dan Pengumpulan Data}
+
+Populasi sasaran kajian adalah mahasiswa aktif pada perguruan tinggi di Indonesia. Sampel analisis terdiri atas 108 mahasiswa aktif dari berbagai perguruan tinggi yang menyatakan setuju berpartisipasi dan memberikan pasangan jawaban lengkap. Dengan demikian, sampel mencakup mahasiswa dari lebih dari satu perguruan tinggi, tetapi tidak diperlakukan sebagai sampel yang mewakili seluruh mahasiswa aktif di Indonesia.
+
+Data primer dikumpulkan melalui kuesioner daring menggunakan Google Forms. Rekap mencatat respons pada 23 sampai 27 November 2026. Pengisian berlangsung secara sukarela dan responden dijangkau berdasarkan kemudahan akses, sehingga teknik sampling yang digunakan adalah non-probability sampling dengan pendekatan \textit{convenience sampling}. Peluang setiap mahasiswa dalam populasi untuk terpilih tidak diketahui.
+
+\subsection{Validasi dan Perlindungan Data}
+
+Rekap awal dan rekap berkode masing-masing berisi 108 baris. Semua pasangan $X$ dan $Y$ cocok secara numerik menurut urutan baris. Pemeriksaan kesamaan teks setelah penyeragaman huruf dan spasi tidak menemukan pengulangan nama, email, nomor induk mahasiswa, cap waktu, atau baris jawaban lengkap. Ada 19 pasangan durasi yang berulang dengan 36 kemunculan tambahan. Kesamaan durasi saja belum cukup untuk menyimpulkan respons ganda.
+
+Pembersihan terbatas pada penyeragaman penulisan $10{,}5$ pada dua sel sumber untuk satu jawaban. Semua durasi berada pada rentang fisik 0 sampai 168 jam dan jumlah $X+Y$ terbesar adalah 105 jam. Seluruh jawaban, termasuk nol dan nilai ekstrem yang masih wajar, dipertahankan dengan nilai numerik semula. Tabel~\ref{tab:data_mentah} menyajikan seluruh pasangan dengan kode responden. Rekap asli yang diperlukan untuk verifikasi terpisah dari penyajian data berkode.
+
+\section{Metode Analisis}
+
+\subsection{Statistika Deskriptif dan Penaksiran Parameter}
+
+Rata-rata, median, dan modus menggambarkan pemusatan data, sedangkan kuartil menunjukkan letak data. Simpangan baku, variansi sampel dengan pembagi $n-1$, serta rentang dan rentang antarkuartil (\textit{interquartile range}, IQR) menggambarkan penyebarannya \parencite{sudjana2005metoda}. Kuartil dihitung dengan interpolasi linear tipe 7. Kemencengan Fisher--Pearson dan \textit{excess kurtosis} Fisher dihitung dengan koreksi bias. Batas Tukey $Q_1-1{,}5\,\mathrm{IQR}$ dan $Q_3+1{,}5\,\mathrm{IQR}$ digunakan untuk menandai nilai ekstrem secara deskriptif.
+
+Selang rata-rata dihitung dengan pendekatan normal sampel besar menggunakan simpangan baku sampel $s$ untuk menaksir simpangan baku populasi $\sigma$. Sebagai pembanding, selang Student-$t$ menggunakan $n-1$ derajat kebebasan. Selang variansi memakai distribusi chi-kuadrat dengan $n-1$ derajat kebebasan \parencite{sudjana2005metoda}. Pembanding variansi memakai persentil \textit{bootstrap} dari 20.000 pengambilan ulang $n$ pasangan responden dengan pengembalian. Seluruh tingkat kepercayaan diperlakukan sebagai tingkat kepercayaan nominal karena teknik non-probability sampling tidak menjamin keterwakilan populasi, sedangkan asumsi statistik juga perlu diperhitungkan.
+
+\subsection{Pengujian Rata-Rata}
+
+Uji Student-$t$ satu sampel menguji rata-rata populasi terhadap suatu nilai acuan \parencite{siregar2013parametrik}. Untuk rata-rata $Y$, penelitian ini memakai tolok ukur hipotetis $\mu_0=14$ jam/7 hari, setara dengan dua jam per hari. Pengujian memakai rata-rata dan galat baku yang sama dengan penaksiran parameter. Keputusan dari wilayah penolakan diperiksa kembali dengan membandingkan nilai-$p$ dengan taraf signifikansi.
+
+\subsection{Pembagian Kelompok dan Perbandingan Variansi}
+
+Median $X$ membatasi kelompok 1 ($X\leq \operatorname{median}(X)$) dan kelompok 2 ($X>\operatorname{median}(X)$). Rasio variansi $Y$ kelompok 1 terhadap kelompok 2 diuji dua arah dengan distribusi $F$ \parencite{sudjana2005metoda}. Sebagai pembanding yang lebih tahan terhadap penyimpangan dari normalitas, uji Brown--Forsythe menggunakan simpangan mutlak dari median setiap kelompok \parencite{sonjaya2025prasyarat}.
+
+\subsection{Regresi dan Diagnostik}
+
+Seluruh pasangan digunakan untuk membentuk garis regresi kuadrat terkecil $\widehat Y=a+bX$ \parencite{kadir2022terapan}. Korelasi Pearson dan $R^2$ merangkum hubungan linier sampel. Uji $t$ dua arah pada taraf 5\% menguji kemiringan populasi. Galat baku HC3 digunakan sebagai pembanding ketika variansi residual diduga tidak konstan.
+
+Uji Shapiro--Wilk \parencite{sonjaya2025prasyarat} memeriksa normalitas kedua variabel, $Y$ per kelompok, dan residual. Uji Breusch--Pagan versi Koenker menilai homoskedastisitas. Uji RESET dengan galat baku HC3 memeriksa tambahan suku kuadrat dan kubik dari nilai taksiran. Jarak Cook, \textit{leverage}, dan residual terstudentisasi eksternal menandai pengamatan yang perlu diperiksa. Analisis sensitivitas menghitung ulang model setelah mengecualikan pengamatan tertentu secara sementara. Independensi dinilai dari desain survei karena pengisian dilakukan per mahasiswa dan kemungkinan ketergantungan antarmahasiswa masih terbuka.
+
+\addtocontents{toc}{\protect\addvspace{\baselineskip}}
+\chapter{HASIL DAN PEMBAHASAN}
+
+\section{Statistik Deskriptif dan Penaksiran Parameter}
+
+\subsection{Pemusatan dan Penyebaran}
+
+Tabel~\ref{tab:deskriptif} merangkum 108 pasangan. Satuan ukuran durasi adalah jam/7 hari dan satuan variansi adalah $(\text{jam/7 hari})^2$.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|L|Z|Z|}
+    \hline
+    \textbf{Statistik} & \textbf{$X$} & \textbf{$Y$} \\ \hline
+    \BarisDeskriptif
+  \end{tabularx}
+  \caption{Statistik deskriptif durasi bermain game dan waktu belajar mandiri}
+  \label{tab:deskriptif}
+\end{table}
+
+Untuk setiap variabel $z$ berlaku $\bar z=\sum z_i/n$ dan
+\begin{equation}
+  s_z^2=\frac{\sum z_i^2-(\sum z_i)^2/n}{n-1},\qquad s_z=\sqrt{s_z^2}.
+  \label{eq:variansi_sampel}
+\end{equation}
+Dengan $n=108$, rata-rata $X$ adalah $845{,}5/108=7{,}8287$ dan rata-rata $Y$ adalah $1690/108=15{,}6481$. Variansi $X$ diperoleh dari $(22223{,}25-845{,}5^2/108)/107=145{,}8325$, sedangkan variansi $Y$ dari $(46902-1690^2/108)/107=191{,}1835$. Akar kedua variansi tersebut berturut-turut adalah $12{,}0761$ dan $13{,}8269$.
+
+Rata-rata melebihi median pada kedua variabel. Nilai kemencengan positif dan frekuensi pada Tabel~\ref{tab:histogram} menunjukkan konsentrasi pada durasi rendah dengan ekor kanan, terutama untuk $X$. Kelas pada tabel itu menjadi dasar Gambar~\ref{fig:histogram_xy}. Sebanyak 42 mahasiswa melaporkan nol jam bermain dan 9 melaporkan nol jam belajar mandiri. Batas Tukey adalah $-16{,}3125$ dan $27{,}1875$ untuk $X$, serta $-21{,}5000$ dan $46{,}5000$ untuk $Y$. Batas atas menandai 9 nilai $X$ dan 5 nilai $Y$. Semua nilai itu tetap dianalisis.
+
+Dari pasangan pengamatan diperoleh kovariansi sampel $43{,}9765$ $(\text{jam/7 hari})^2$. Nilai ini mengarah pada dugaan awal bahwa durasi yang lebih tinggi cenderung muncul bersama waktu belajar yang lebih tinggi. Besaran dan ketidakpastian hubungan diperiksa melalui regresi.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|Z|Z|Z|Z|}
+    \hline
+    \textbf{Kelas $X$} & \textbf{Frekuensi} & \textbf{Kelas $Y$} & \textbf{Frekuensi} \\ \hline
+    \BarisHistogram
+    Total & 108 & Total & 108 \\ \hline
+  \end{tabularx}
+  \caption{Distribusi frekuensi durasi dalam kelas selebar 10 jam}
+  \label{tab:histogram}
+\end{table}
+
+\GambarAnalisis{histogram_xy.pdf}{Histogram durasi bermain game ($X$) dan belajar mandiri ($Y$) selama tujuh hari pada 108 responden.}{fig:histogram_xy}
+
+\subsection{Selang Kepercayaan Rata-Rata}
+
+Misalkan $q_D(p)$ adalah kuantil distribusi $D$ dengan peluang kumulatif kiri $p$. Dengan $\sigma$ tidak diketahui, galat baku rata-rata ditaksir sebagai $SE=s/\sqrt n$. Ukuran sampel 108 memberi dasar untuk pendekatan normal melalui teorema limit pusat jika pengamatan cukup independen. Kemencengan, terutama pada $X$, membuat pendekatan ini perlu dibaca sebagai taksiran. Rumus selangnya adalah
+\begin{equation}
+  \bar z \pm e,\qquad e=q_D(1-\alpha/2)\,SE.
+  \label{eq:selang_rata}
+\end{equation}
+Distribusi $D$ adalah normal baku untuk taksiran utama dan Student-$t_{107}$ untuk pembanding. Dengan simpangan baku sampel, $SE_X=12{,}0761/\sqrt{108}=1{,}1620$ dan $SE_Y=13{,}8269/\sqrt{108}=1{,}3305$. Sebagai contoh pada tingkat 95\%, substitusi normal untuk $Y$ adalah $15{,}6481\pm (1{,}9600)(1{,}3305)$, dengan galat $2{,}6077$ jam/7 hari. Tabel~\ref{tab:interval_normal} dan Tabel~\ref{tab:interval_t} memakai presisi penuh sebelum pembulatan.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|c|c|Z|Z|Z|c|}
+    \hline
+    \textbf{Variabel} & \textbf{Tingkat} & \textbf{$SE$} & \textbf{$q_Z$} & \textbf{$e$} & \textbf{Selang (jam/7 hari)} \\ \hline
+    \BarisIntervalNormal
+  \end{tabularx}
+  \caption{Selang kepercayaan rata-rata dengan pendekatan normal}
+  \label{tab:interval_normal}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|Z|Z|Z|Z|c|}
+    \hline
+    \textbf{Variabel} & \textbf{Tingkat} & \textbf{$q_t$} & \textbf{$e$} & \textbf{Selang (jam/7 hari)} \\ \hline
+    \BarisIntervalStudent
+  \end{tabularx}
+  \caption{Selang kepercayaan rata-rata pembanding dengan Student-$t_{107}$}
+  \label{tab:interval_t}
+\end{table}
+
+\GambarAnalisis{selang_normal.pdf}{Daerah tengah 90\% dan 95\% pada distribusi normal baku untuk penaksiran rata-rata $X$ dan $Y$.}{fig:selang_normal}
+
+Gambar~\ref{fig:selang_normal} merujuk pada kuantil normal yang sama untuk $X$ dan $Y$. Pada tingkat 95\%, selang pendekatan normal adalah $[5{,}5512\,;\,10{,}1062]$ untuk $X$ dan $[13{,}0404\,;\,18{,}2559]$ untuk $Y$. Selang 95\% lebih lebar daripada selang 90\% karena nilai kritis dan galatnya lebih besar. Selang Student-$t$ sedikit lebih lebar pada tingkat yang sama. Dalam pengambilan sampel berulang yang memenuhi asumsi metode, tingkat kepercayaan menyatakan proporsi selang yang diharapkan mencakup parameter. Karena penelitian ini menggunakan non-probability sampling dengan pendekatan convenience sampling, hasil tersebut tidak menjamin keterwakilan atau generalisasi ke seluruh mahasiswa aktif perguruan tinggi di Indonesia.
+
+\subsection{Selang Kepercayaan Variansi}
+
+Di bawah asumsi sampel acak independen dari populasi normal, $(n-1)s^2/\sigma^2$ berdistribusi $\chi^2_{n-1}$. Dengan $\nu=107$, susunan selang variansi adalah
+\begin{equation}
+  \left[
+    \frac{107s^2}{q_{\chi^2_{107}}(1-\alpha/2)}\,;\,
+    \frac{107s^2}{q_{\chi^2_{107}}(\alpha/2)}
+  \right].
+  \label{eq:selang_variansi}
+\end{equation}
+Pembilangnya $15604{,}0810$ untuk $X$ dan $20456{,}6296$ untuk $Y$. Sebagai contoh, pada 95\% variansi $X$ memiliki batas bawah $15604{,}0810/137{,}5167$ dan batas atas $15604{,}0810/80{,}2668$. Selang ini asimetris terhadap $s_X^2$. Jarak ke batas bawah adalah $32{,}3621$, sedangkan jarak ke batas atas $48{,}5702$. Tabel~\ref{tab:interval_variansi} menyajikan selang dalam $(\text{jam/7 hari})^2$. Gambar~\ref{fig:selang_chi} merujuk pada kuantil peubah pivot di penyebut.
+
+\begin{table}[!htbp]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\linewidth}{|c|c|Z|Z|c|c|}
+    \hline
+    \textbf{Var.} & \textbf{Tingkat} & \textbf{$q_{\mathrm{bawah}}$} & \textbf{$q_{\mathrm{atas}}$} & \textbf{Chi-kuadrat} & \textbf{Bootstrap} \\ \hline
+    \BarisIntervalVariansi
+  \end{tabularx}
+  \caption{Selang variansi chi-kuadrat dan persentil \textit{bootstrap}}
+  \label{tab:interval_variansi}
+\end{table}
+
+\GambarAnalisis{selang_chi_kuadrat.pdf}{Daerah tengah 90\% dan 95\% pada distribusi $\chi^2_{107}$ untuk penaksiran variansi $X$ dan $Y$.}{fig:selang_chi}
+
+Hasil Shapiro--Wilk pada Tabel~\ref{tab:normalitas} memberi bukti penyimpangan dari normalitas pada $X$ dan $Y$. Karena itu, cakupan nominal selang chi-kuadrat tidak terjamin. Sebagai pembanding, batas \textit{bootstrap} merupakan persentil $\alpha/2$ dan $1-\alpha/2$ dari variansi hasil pengambilan ulang. Untuk $X$, selang pembanding 95\% jauh lebih lebar, yaitu $[68{,}4972\,;\,264{,}3542]$. Perbedaan ini menunjukkan bahwa simpulan tentang besarnya variansi sensitif terhadap metode. Pengambilan ulang dari sampel yang sama tetap mewarisi keterbatasan keterwakilan survei akibat non-probability sampling.
+
+\section{Uji Hipotesis}
+
+Tolok ukur hipotetis $\mu_0=14$ jam per minggu, atau 14 jam/7 hari, setara dengan alokasi dua jam sehari selama tujuh hari. Angka tersebut berfungsi sebagai skenario perbandingan dan bukan standar akademik resmi. Hasil uji tidak dapat digunakan untuk menilai pemenuhan standar akademik. Ketiga pengujian menggunakan
+\begin{equation}
+  t_{\mathrm{hitung}}=\frac{\bar Y-\mu_0}{SE_Y}
+  =\frac{15{,}6481-14}{1{,}3305}=1{,}2387,\qquad \nu=107.
+  \label{eq:t_rata}
+\end{equation}
+Taraf signifikansi $0{,}10$, $0{,}05$, dan $0{,}01$ masing-masing berpadanan dengan tingkat kepercayaan 90\%, 95\%, dan 99\%. Pada hipotesis nol berbentuk pertidaksamaan, peluang dihitung pada batas $\mu_Y=14$.
+
+\begin{enumerate}
+  \item \textbf{Satu arah kiri.} $H_0\colon\mu_Y\geq 14$ dan $H_1\colon\mu_Y<14$. Tolak $H_0$ jika $t<q_{t_{107}}(\alpha)$. Probabilitas kumulatif kiri pada $t_{\mathrm{hitung}}$ adalah $0{,}8909$. Ketiga taraf memberi keputusan gagal menolak $H_0$. Bukti untuk rata-rata di bawah 14 jam/7 hari tidak memadai.
+  \item \textbf{Satu arah kanan.} $H_0\colon\mu_Y\leq 14$ dan $H_1\colon\mu_Y>14$. Tolak $H_0$ jika $t>q_{t_{107}}(1-\alpha)$. Peluang ekor kanan adalah $0{,}1091$. Ketiga taraf memberi keputusan gagal menolak $H_0$. Rata-rata sampel berada 1,6481 jam di atas tolok ukur, tetapi selisihnya belum cukup untuk menyimpulkan rata-rata yang lebih tinggi pada taraf yang ditetapkan.
+  \item \textbf{Dua arah.} $H_0\colon\mu_Y=14$ dan $H_1\colon\mu_Y\neq14$. Tolak $H_0$ jika $|t|>q_{t_{107}}(1-\alpha/2)$. Nilai-$p$ dua kali peluang ekor kanan dari $|t_{\mathrm{hitung}}|$, yaitu $0{,}2181$. Ketiga taraf memberi keputusan gagal menolak $H_0$. Nilai 14 juga berada dalam kedua selang Student-$t$ pada Tabel~\ref{tab:interval_t}.
+\end{enumerate}
+
+Tabel~\ref{tab:uji_rata} merangkum batas untuk sembilan kombinasi. Batas pada Gambar~\ref{fig:uji_rata} mengikuti arah uji dan taraf yang sama.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|Z|Z|c|Z|c|}
+    \hline
+    \textbf{Arah} & \textbf{Tingkat} & \textbf{Daerah penolakan} & \textbf{Nilai-$p$} & \textbf{Keputusan} \\ \hline
+    \BarisUjiRataRata
+  \end{tabularx}
+  \caption{Daerah penolakan dan keputusan uji rata-rata $Y$ untuk $t_{\mathrm{hitung}}=1{,}2387$}
+  \label{tab:uji_rata}
+\end{table}
+
+\GambarAnalisis{uji_rata_rata.pdf}{Daerah penolakan uji Student-$t_{107}$ satu arah kiri, satu arah kanan, dan dua arah pada tiga taraf signifikansi.}{fig:uji_rata}
+
+\section{Pembagian Kelompok Data}
+
+Median durasi bermain adalah 3 jam/7 hari. Kelompok 1 memuat 59 responden dengan $X\leq3$, termasuk enam responden yang tepat pada median. Kelompok 2 memuat 49 responden dengan $X>3$. Setiap responden masuk tepat sekali, sehingga $59+49=108$. Tabel~\ref{tab:kelompok} menyajikan durasi dalam jam/7 hari dan variansi dalam $(\text{jam/7 hari})^2$.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|L|Z|Z|}
+    \hline
+    \textbf{Statistik} & \textbf{Kelompok 1 ($X\leq3$)} & \textbf{Kelompok 2 ($X>3$)} \\ \hline
+    \BarisKelompok
+  \end{tabularx}
+  \caption{Ringkasan waktu belajar menurut kelompok durasi bermain}
+  \label{tab:kelompok}
+\end{table}
+
+Kelompok dengan durasi bermain lebih tinggi memiliki rata-rata dan simpangan baku waktu belajar yang lebih besar dalam sampel. Uji $F$ pada subbab berikutnya berfokus pada perbedaan variansi $Y$.
+
+\section{Uji Perbandingan Variansi (Distribusi F)}
+
+Hipotesis uji adalah $H_0\colon\sigma_1^2=\sigma_2^2$ dan $H_1\colon\sigma_1^2\neq\sigma_2^2$, dengan $\sigma_j^2$ variansi $Y$ pada kelompok $j$. Untuk kelompok 1, $\sum Y_i=776$ dan $\sum Y_i^2=19170$, sedangkan untuk kelompok 2 jumlahnya 914 dan 27732. Melalui Persamaan~\eqref{eq:variansi_sampel}, kedua variansi dan rasio dihitung sebagai berikut.
+\begin{align}
+  s_1^2 &= \frac{19170-776^2/59}{58}=154{,}5453,\\
+  s_2^2 &= \frac{27732-914^2/49}{48}=222{,}5646,\\
+  F_{\mathrm{hitung}} &= \frac{s_1^2}{s_2^2}=0{,}6944,\qquad
+  (\nu_1,\nu_2)=(58,48).
+  \label{eq:rasio_f}
+\end{align}
+Urutan pembilang mengikuti urutan kelompok yang telah ditetapkan. Notasi $f_{\alpha}$ di Tabel~\ref{tab:uji_f} berarti peluang $\alpha$ di ekor kanan, yaitu $q_{F_{58,48}}(1-\alpha)$. Keputusan uji dua arah memakai daerah $F<q_{F_{58,48}}(\alpha/2)$ atau $F>q_{F_{58,48}}(1-\alpha/2)$.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|Z|Z|c|c|c|}
+    \hline
+    \textbf{$\alpha$} & \textbf{$f_\alpha$} & \textbf{Batas bawah} & \textbf{Batas atas} & \textbf{Keputusan} \\ \hline
+    \BarisUjiF
+  \end{tabularx}
+  \caption{Titik ekor kanan dan batas penolakan uji $F$ dua arah}
+  \label{tab:uji_f}
+\end{table}
+
+\GambarAnalisis{distribusi_f.pdf}{Rasio variansi $Y$ pada kurva $F_{58,48}$ dengan titik ekor kanan dan batas penolakan dua arah.}{fig:distribusi_f}
+
+Gambar~\ref{fig:distribusi_f} membedakan batas ekor kanan yang diminta dan batas keputusan dua arah. Peluang ekor kiri pada rasio teramati adalah $0{,}0921$ dan peluang ekor kanan $0{,}9079$. Nilai-$p$ dua arah adalah dua kali peluang ekor yang lebih kecil, yaitu $0{,}1841$. Rasio berada di antara kedua batas pada taraf 5\% dan 1\%, sehingga keputusan uji klasik adalah gagal menolak $H_0$ pada kedua taraf.
+
+Shapiro--Wilk menunjukkan penyimpangan normalitas pada $Y$ di kedua kelompok. Peluang uji $F$ klasik patut ditafsirkan dengan hati-hati karena distribusi acuannya sensitif terhadap kondisi tersebut. Brown--Forsythe memberi $F(1,106)=0{,}1914$ dengan nilai-$p$ $0{,}6627$. Kedua metode gagal menolak kesamaan variansi. Data masih menyisakan ketidakpastian mengenai besar perbedaan variansi antarkelompok.
+
+\section{Analisis Regresi Linier Sederhana}
+
+\subsection{Koefisien dan Kekuatan Hubungan}
+
+Untuk 108 pasangan, besaran awalnya adalah
+\begin{gather*}
+  \sum X=845{,}5,\qquad \sum Y=1690,\\
+  \sum X^2=22223{,}25,\qquad \sum Y^2=46902,\qquad \sum XY=17936.
+\end{gather*}
+Dengan $S_{XX}=\sum X^2-(\sum X)^2/n$, $S_{YY}=\sum Y^2-(\sum Y)^2/n$, dan $S_{XY}=\sum XY-(\sum X)(\sum Y)/n$, diperoleh
+\begin{align*}
+  S_{XX} &= 22223{,}25-845{,}5^2/108=15604{,}0810,\\
+  S_{YY} &= 46902-1690^2/108=20456{,}6296,\\
+  S_{XY} &= 17936-(845{,}5)(1690)/108=4705{,}4907.
+\end{align*}
+Koefisien kemiringan $b=S_{XY}/S_{XX}=0{,}3016$ dan konstanta $a=\bar Y-b\bar X=13{,}2874$. Dengan pembulatan empat desimal, garisnya adalah
+\begin{equation}
+  \widehat Y=13{,}2874+0{,}3016X.
+  \label{eq:regresi}
+\end{equation}
+Model menaksir waktu belajar $13{,}2874$ jam/7 hari pada $X=0$. Selisih satu jam bermain per tujuh hari berkaitan dengan selisih taksiran waktu belajar sekitar $0{,}3016$ jam per tujuh hari pada garis sampel.
+
+Korelasi Pearson dihitung sebagai $r=S_{XY}/\sqrt{S_{XX}S_{YY}}=0{,}2634$, yang menunjukkan hubungan linier positif lemah. Koefisien determinasi $R^2=r^2=0{,}0694$ berarti garis menjelaskan sekitar 6,94\% variasi $Y$ terhadap rata-ratanya dalam sampel. Persamaan~\eqref{eq:regresi} menjadi dasar garis pada Gambar~\ref{fig:regresi}.
+
+\GambarAnalisis{regresi_xy.pdf}{Diagram pencar durasi bermain dan waktu belajar mandiri dengan garis kuadrat terkecil untuk 108 pasangan.}{fig:regresi}
+
+\subsection{Interpolasi dan Ekstrapolasi}
+
+Untuk interpolasi pada $X=14$, substitusi $a+b(14)$ dengan koefisien sebelum pembulatan memberi $\widehat Y=17{,}5091$ jam/7 hari. Nilai 14 termasuk dalam rentang $X$ teramati, yaitu 0 sampai 84 jam/7 hari. Untuk ekstrapolasi pada $X=90$, perhitungan $a+b(90)$ memberi $\widehat Y=40{,}4273$ jam/7 hari. Ini merupakan taksiran matematis di luar rentang data, tempat bentuk hubungan tidak dapat diperiksa melalui sampel.
+
+\subsection{Uji Kemiringan dan Diagnostik}
+
+Jumlah kuadrat residual $SSE=S_{YY}-bS_{XY}=19037{,}6647$. Jumlah kuadrat regresi $bS_{XY}=1418{,}9649$. Galat kuadrat tengah $MSE=SSE/106=179{,}6006$ dan akar $MSE$ adalah $13{,}4015$ jam/7 hari. Galat baku kemiringan klasik adalah $SE(b)=\sqrt{MSE/S_{XX}}=0{,}1073$. Galat baku konstanta $\sqrt{MSE(1/n+\bar X^2/S_{XX})}$ adalah $1{,}5390$.
+
+Uji dua arah membandingkan $H_0\colon\beta_1=0$ dengan $H_1\colon\beta_1\neq0$. Statistik klasik $t=b/SE(b)=2{,}8108$ dengan $\nu=106$ melampaui batas atas $q_{t_{106}}(0{,}975)=1{,}9826$. Dengan nilai-$p$ $0{,}0059$, uji klasik menolak $H_0$ pada taraf 5\%.
+
+\begin{table}[!htbp]
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\linewidth}{|L|c|c|c|c|c|c|c|}
+    \hline
+    \textbf{Model} & \textbf{$n$} & \textbf{$\nu$} & \textbf{$b$} & \textbf{$SE(b)$} & \textbf{$t$} & \textbf{Nilai-$p$} & \textbf{Selang 95\%} \\ \hline
+    \BarisUjiKoefisien
+  \end{tabularx}
+  \caption{Uji kemiringan klasik, dengan HC3, dan pada analisis sensitivitas}
+  \label{tab:uji_koefisien}
+\end{table}
+
+Pada taraf diagnostik 5\%, Shapiro--Wilk menunjukkan penyimpangan dari normalitas untuk kedua variabel, masing-masing kelompok $Y$, dan residual. Hasil untuk residual digunakan sebagai petunjuk diagnostik karena residual berasal dari model yang ditaksir. Breusch--Pagan versi Koenker memberi $LM=6{,}1588$ dengan satu derajat kebebasan dan nilai-$p$ $0{,}0131$. Hasil ini mendukung indikasi bahwa variansi residual berubah menurut $X$. RESET dengan HC3 memberi $F(2,104)=0{,}7464$ dan nilai-$p$ $0{,}4766$. Pemeriksaan tersebut belum mendeteksi tambahan bentuk kuadrat atau kubik yang diuji.
+
+\begin{table}[!htbp]
+  \centering
+  \begin{tabularx}{\linewidth}{|L|Z|Z|Z|}
+    \hline
+    \textbf{Data} & \textbf{$n$} & \textbf{$W$} & \textbf{Nilai-$p$} \\ \hline
+    \BarisNormalitas
+  \end{tabularx}
+  \caption{Hasil uji normalitas Shapiro--Wilk}
+  \label{tab:normalitas}
+\end{table}
+
+Koreksi HC3 mempertahankan koefisien yang sama, tetapi memperbesar galat baku kemiringan menjadi $0{,}1886$. Uji dengan HC3 gagal menolak $H_0$ pada taraf 5\% ($p=0{,}1128$). Selang 95\% HC3 mencakup nol. Dengan hasil diagnostik dan pembanding tersebut, bukti signifikansi klasik perlu ditafsirkan dengan hati-hati.
+
+Tujuh pengamatan melewati ambang penapisan Cook $4/n=0{,}0370$. Nilai terbesar adalah $D=0{,}8597$ pada R032. Delapan pengamatan melewati ambang \textit{leverage} $2(2)/n=0{,}0370$, dan satu memiliki residual terstudentisasi eksternal dengan nilai mutlak di atas 3. Gambar~\ref{fig:diagnostik} merujuk pada residual dan jarak Cook model lengkap. Tabel~\ref{tab:uji_koefisien} menunjukkan bahwa pengeluaran sementara R032 menaikkan kemiringan menjadi $0{,}4405$, sedangkan pengeluaran seluruh pengamatan bertanda Cook menurunkannya menjadi $0{,}1063$. Arah kemiringan tetap positif, dengan besaran dan ketidakpastian yang sensitif terhadap pengamatan berpengaruh. Model utama mempertahankan seluruh 108 pasangan.
+
+\GambarAnalisis{diagnostik_regresi.pdf}{Diagnostik regresi melalui grafik residual, kuantil normal, dan jarak Cook.}{fig:diagnostik}
+
+\section{Analisis Hasil Terintegrasi}
+
+Rata-rata waktu belajar mandiri adalah $15{,}6481$ jam/7 hari dan simpangan bakunya $13{,}8269$ jam/7 hari. Selang rata-rata 90\% dan 95\% menempatkan tolok ukur 14 jam di antara batasnya. Ini selaras dengan hasil uji rata-rata dua arah. Pada taraf yang sama, hasil uji satu arah juga belum memberi bukti bahwa rata-rata waktu belajar lebih rendah atau lebih tinggi daripada tolok ukur. Selang chi-kuadrat dan pembanding \textit{bootstrap} menunjukkan bahwa estimasi variansi bergantung pada asumsi sebaran, terutama untuk $X$ yang sangat menceng.
+
+Kelompok $X>3$ memiliki variansi $Y$ lebih besar dalam sampel. Namun, uji $F$ dan Brown--Forsythe belum mendukung kesimpulan bahwa keragaman waktu belajar berbeda antarkelompok. Regresi menilai apakah rata-rata bersyarat $Y$ berubah sepanjang rentang $X$. Karena itu, kemiringan positif pada model dapat muncul bersamaan dengan hasil uji variansi dan uji rata-rata yang gagal menolak hipotesis nol masing-masing.
+
+Asosiasi positif pada regresi tergolong lemah dan keputusan uji kemiringan berubah setelah koreksi HC3. Data dilaporkan sendiri sehingga durasi dapat terpengaruh ingatan atau pembulatan responden. Pengamatan tujuh hari juga dapat mencerminkan beban belajar pada pekan tertentu. Non-probability sampling dengan pendekatan convenience sampling dan partisipasi sukarela membatasi generalisasi hasil ke seluruh mahasiswa aktif perguruan tinggi di Indonesia; hasil terutama menggambarkan 108 responden yang dianalisis. Pemeriksaan duplikasi mendukung pemisahan jawaban per responden, sedangkan kemungkinan kesamaan jadwal atau lingkungan di antara mahasiswa menyisakan ketidakpastian tentang independensi. Karena survei bersifat observasional dan tidak mengendalikan faktor seperti beban tugas, hasil regresi hanya mendeskripsikan asosiasi pada data yang dianalisis dan tidak membuktikan hubungan sebab-akibat.
+
+\addtocontents{toc}{\protect\addvspace{\baselineskip}}
+\chapter{KESIMPULAN}
+
+Empat kesimpulan berikut menjawab rumusan masalah berdasarkan hasil analisis terhadap 108 responden.
+
+\begin{enumerate}
+  \item Di antara 108 responden, durasi bermain game rata-rata $7{,}8287$ jam/7 hari dan waktu belajar mandiri rata-rata $15{,}6481$ jam/7 hari. Simpangan bakunya masing-masing $12{,}0761$ dan $13{,}8269$ jam/7 hari. Kedua sebaran menceng ke kanan. Selang normal 95\% adalah $[5{,}5512\,;\,10{,}1062]$ untuk rata-rata $X$ dan $[13{,}0404\,;\,18{,}2559]$ untuk rata-rata $Y$. Selang variansi 90\% dan 95\% menunjukkan kepekaan terhadap metode, terutama untuk $X$.
+  \item Uji rata-rata waktu belajar terhadap tolok ukur hipotetis $\mu_0=14$ jam/7 hari gagal menolak $H_0$ pada tingkat kepercayaan 90\%, 95\%, dan 99\% untuk masing-masing pengujian arah kiri, arah kanan, dan dua arah. Nilai pembanding ini bukan standar akademik resmi.
+  \item Variansi waktu belajar pada kelompok $X\leq3$ dan $X>3$ berturut-turut $154{,}5453$ dan $222{,}5646$ $(\text{jam/7 hari})^2$. Uji $F$ dua arah pada taraf 5\% dan 1\% serta pembanding Brown--Forsythe memberi bukti yang belum cukup untuk menyimpulkan perbedaan variansi.
+  \item Model $\widehat Y=13{,}2874+0{,}3016X$ menunjukkan asosiasi linier positif lemah ($r=0{,}2634$ dan $R^2=0{,}0694$). Kemiringan signifikan berdasarkan uji klasik, sedangkan pembanding HC3 tidak signifikan pada taraf 5\%. Nilai prediksi di luar rentang data merupakan ekstrapolasi. Desain survei membatasi penafsiran pada asosiasi dan membatasi generalisasi ke mahasiswa di luar sampel.
+\end{enumerate}
+
+\clearpage
+\addtocontents{toc}{\protect\addvspace{\baselineskip}}
+\printbibliography[heading=bibintoc,title={DAFTAR PUSTAKA}]
+
+\clearpage
+\chapter*{LAMPIRAN}
+\addcontentsline{toc}{chapter}{LAMPIRAN}
+
+\section*{Lampiran 1. Pasangan Data Responden}
+
+\begingroup
+\singlespacing
+\setlength{\LTpre}{0pt}
+\setlength{\LTcapwidth}{\linewidth}
+\captionsetup[longtable]{skip=4pt}
+\newcommand{\JudulTabelSampel}{Durasi bermain game dan belajar mandiri seluruh responden}
+\renewcommand{\thetable}{A.\arabic{table}}
+\setcounter{table}{0}
+\makeatletter
+\patchcmd{\LT@output}{\vss}{\vfil}{}{\PackageError{laporan}{Penyesuaian tabel gagal}{}}
+\patchcmd{\LT@output}{\vss}{\vfil}{}{\PackageError{laporan}{Penyesuaian tabel gagal}{}}
+\makeatother
+\begin{longtable}{|*{3}{C{\dimexpr(\linewidth-6\tabcolsep-4\arrayrulewidth)/3\relax}|}}
+  \hline
+  \textbf{ID Responden} & \textbf{$X$ (jam/7 hari)} & \textbf{$Y$ (jam/7 hari)} \\ \hline
+  \endhead
+  \endfoot
+  \caption[]{\JudulTabelSampel}\label{tab:data_mentah}\\
+  \endlastfoot
+  \noalign{\addcontentsline{lot}{table}{\protect\numberline{\thetable}\JudulTabelSampel}}
+  \input{analisis/lanjutan/hasil/baris_sampel}
+\end{longtable}
+\endgroup
+
+\section*{Lampiran 2. Uraian Perhitungan Tambahan}
+
+\textbf{Kuartil dan kemencengan.} Dengan posisi $h=1+(n-1)p$ dan $j=\lfloor h\rfloor$, kuartil diperoleh dari $z_{(j)}+(h-j)(z_{(j+1)}-z_{(j)})$. Pada $Q_3$ untuk $X$, $h=81{,}25$ dan dua pengamatan yang mengapit posisi tersebut adalah $10{,}5$ dan 12. Hasilnya $10{,}5+0{,}25(12-10{,}5)=10{,}875$. Jika $m_r=n^{-1}\sum_i(z_i-\bar z)^r$, koefisien bentuk yang digunakan adalah
+\[
+  G_1=\frac{\sqrt{n(n-1)}}{n-2}\frac{m_3}{m_2^{3/2}},
+  \qquad
+  G_2=\frac{n-1}{(n-2)(n-3)}
+      \left[(n+1)\left(\frac{m_4}{m_2^2}-3\right)+6\right].
+\]
+Sebagai contoh, untuk $X$ diperoleh $m_2=144{,}4822$, $m_3=5168{,}2586$, dan $m_4=342972{,}7031$. Substitusi dengan $n=108$ menghasilkan $G_1=3{,}0180$ dan $G_2=14{,}1306$.
+
+\textbf{Brown--Forsythe.} Setiap $Y_{ij}$ ditransformasi menjadi $Z_{ij}=|Y_{ij}-\widetilde{Y}_j|$, dengan median kelompok masing-masing 10 dan 14. Rasio kuadrat tengah antarkelompok terhadap kuadrat tengah dalam kelompok dari ANOVA satu arah atas $Z$ menghasilkan statistik $F(1,106)=0{,}1914$.
+
+\textbf{Jarak Cook dan HC3.} Jika $e_i=Y_i-\widehat Y_i$, $h_{ii}$ adalah \textit{leverage}, dan terdapat dua koefisien, jarak Cook dihitung dengan
+\[
+  D_i=\frac{e_i^2}{2\,MSE}\frac{h_{ii}}{(1-h_{ii})^2}.
+\]
+Untuk HC3, jika $A$ adalah matriks desain yang memuat kolom konstanta dan $X$, kovariansi koefisien ditaksir dengan
+\[
+  (A^\mathsf{T}A)^{-1} A^\mathsf{T}
+  \operatorname{diag}\!\left(\frac{e_i^2}{(1-h_{ii})^2}\right)
+  A(A^\mathsf{T}A)^{-1}.
+\]
+Galat baku HC3 adalah akar elemen diagonal yang sesuai dengan koefisien. Untuk kemiringan, pembagian $0{,}3016/0{,}1886$ menghasilkan $t=1{,}5992$ menggunakan angka sebelum pembulatan.
+
+\section*{Lampiran 3. Dokumentasi Survei}
+
+Survei pada 23--27 November 2026 mencatat 108 jawaban dari mahasiswa aktif yang menyetujui partisipasi. Gambar telah dipotong untuk melindungi identitas responden.
+
+\begingroup
+\renewcommand{\thefigure}{A.\arabic{figure}}
+\renewcommand{\theHfigure}{lampiran.\arabic{figure}}
+\setcounter{figure}{0}
+\setlength{\intextsep}{8pt}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.72\linewidth]{gambar/figure/survei-formulir.png}
+  \caption{Formulir survei penggunaan waktu mahasiswa.}
+  \label{fig:survei_formulir}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.86\linewidth]{gambar/figure/survei-jumlah-jawaban.png}
+  \caption{Ringkasan 108 jawaban survei.}
+  \label{fig:survei_jumlah_jawaban}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{gambar/figure/survei-rekap-durasi.png}
+  \caption{Cuplikan rekap durasi dan kriteria responden.}
+  \label{fig:survei_rekap_durasi}
+\end{figure}
+
+\endgroup
+
+\section*{Lampiran 4. Kode Python Analisis Data}
+
+Kode Python untuk statistika deskriptif, analisis inferensial, dan pembuatan grafik tersedia di \href{https://github.com/pangestuanton/tubes-probstat/tree/main/analisis}{folder analisis di GitHub}.
+
+\section*{Lampiran 5. Uraian Perhitungan Manual}
+
+Berikut adalah detail perhitungan manual seluruh analisis statistik menggunakan spreadsheet formula aktif. Versi interaktif online dapat diakses melalui \href{https://docs.google.com/spreadsheets/d/1kVgdLIj_-gXLNl2cdVMHzG69isBWxyDweFN3o4UNQts/edit?usp=sharing}{Google~Sheets}.
+
+\includepdf[pages=-,fitpaper=true,pagecommand={}]{lampiran/perhitungan-manual.pdf}

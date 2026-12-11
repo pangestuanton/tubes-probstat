@@ -1,0 +1,38 @@
+/tmp/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.xdv
+*.bbl-SAVE-ERROR
+*.bcf-SAVE-ERROR
+
+# Python cache and local environments
+__pycache__/
+*.pyc
+.venv/
+
+# Arsip survei yang memuat identitas responden.
+/docs/* - Responden.csv
+/gambar/figure/arsip-internal/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Final submission package (kept local unless explicitly needed)
+/dist/
