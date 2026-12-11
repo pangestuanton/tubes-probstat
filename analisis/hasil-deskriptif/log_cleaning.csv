@@ -1,3 +1,0 @@
-sumber,ID Responden,variabel,nilai_sebelum,nilai_sesudah,tindakan
-Responden.csv,R009,X,10.5 ,10.5,Normalisasi format; nilai numerik tetap
-Clean.csv,R009,X,"10,5",10.5,Normalisasi format; nilai numerik tetap
