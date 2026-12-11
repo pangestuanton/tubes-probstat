@@ -2,7 +2,7 @@
 
 \section{Latar Belakang}
 
-Bermain game dan belajar mandiri menggunakan sebagian waktu mahasiswa di luar kegiatan perkuliahan terjadwal. Jadwal kuliah, tenggat tugas, dan kegiatan di luar kampus membuat alokasi waktu berbeda antarindividu. \textcite{park2021balancing} memasukkan waktu bermain game dan waktu belajar sebagai dua ukuran dalam studi penggunaan waktu mahasiswa. Pengukuran kedua durasi pada responden yang sama memungkinkan penelitian ini membandingkan alokasi waktu untuk kedua kegiatan pada mahasiswa dari berbagai perguruan tinggi.
+Bermain game dan belajar mandiri menggunakan sebagian waktu mahasiswa di luar kegiatan perkuliahan terjadwal. Jadwal kuliah, tenggat tugas, dan kegiatan di luar kampus membuat alokasi waktu berbeda antarindividu. \textcite{mufid2020kecanduan} menemukan hubungan antara kecanduan game daring dan manajemen waktu pada mahasiswa Fakultas Kedokteran Universitas Lampung. Survei ini mengukur kedua durasi pada mahasiswa dari berbagai perguruan tinggi.
 
 Penelitian ini meminta mahasiswa melaporkan total durasi bermain game dan belajar mandiri selama tujuh hari terakhir. Periode tujuh hari mencakup hari kerja dan akhir pekan, ketika jadwal kuliah dan kesempatan melakukan kegiatan lain dapat berbeda. Total mingguan juga mencakup kegiatan yang terkumpul pada beberapa hari saja, misalnya waktu belajar menjelang tenggat tugas. Kedua variabel memiliki satuan yang sama, yaitu jam/7 hari, sehingga setiap pasangan jawaban menggambarkan alokasi waktu pada periode yang sebanding. Durasi yang dilaporkan menggambarkan pekan pengamatan masing-masing dan dapat berubah pada pekan lain.
 
@@ -63,23 +63,23 @@ Pembersihan terbatas pada penyeragaman penulisan $10{,}5$ pada dua sel sumber un
 
 \subsection{Statistika Deskriptif dan Penaksiran Parameter}
 
-Rata-rata, median, modus, dan kuartil menggambarkan pemusatan data. Simpangan baku, variansi sampel dengan pembagi $n-1$, serta rentang dan rentang antarkuartil (\textit{interquartile range}, IQR) menggambarkan penyebarannya. Kuartil menggunakan interpolasi linear tipe 7. Kemencengan Fisher--Pearson dan \textit{excess kurtosis} Fisher dihitung dengan koreksi bias \parencite{walpole2016probability,devore2015probability}. Batas Tukey $Q_1-1{,}5\,\mathrm{IQR}$ dan $Q_3+1{,}5\,\mathrm{IQR}$ digunakan untuk menandai nilai ekstrem secara deskriptif.
+Rata-rata, median, dan modus menggambarkan pemusatan data, sedangkan kuartil menunjukkan letak data. Simpangan baku, variansi sampel dengan pembagi $n-1$, serta rentang dan rentang antarkuartil (\textit{interquartile range}, IQR) menggambarkan penyebarannya \parencite{sudjana2005metoda}. Kuartil dihitung dengan interpolasi linear tipe 7. Kemencengan Fisher--Pearson dan \textit{excess kurtosis} Fisher dihitung dengan koreksi bias. Batas Tukey $Q_1-1{,}5\,\mathrm{IQR}$ dan $Q_3+1{,}5\,\mathrm{IQR}$ digunakan untuk menandai nilai ekstrem secara deskriptif.
 
-Selang rata-rata dihitung dengan pendekatan normal sampel besar menggunakan simpangan baku sampel $s$ untuk menaksir simpangan baku populasi $\sigma$. Sebagai pembanding, selang Student-$t$ menggunakan $n-1$ derajat kebebasan. Selang variansi memakai distribusi chi-kuadrat dengan $n-1$ derajat kebebasan \parencite{montgomery2018applied}. Pembanding variansi memakai persentil \textit{bootstrap} dari 20.000 pengambilan ulang $n$ pasangan responden dengan pengembalian. Seluruh tingkat kepercayaan diperlakukan sebagai tingkat kepercayaan nominal karena teknik non-probability sampling tidak menjamin keterwakilan populasi, sedangkan asumsi statistik juga perlu diperhitungkan.
+Selang rata-rata dihitung dengan pendekatan normal sampel besar menggunakan simpangan baku sampel $s$ untuk menaksir simpangan baku populasi $\sigma$. Sebagai pembanding, selang Student-$t$ menggunakan $n-1$ derajat kebebasan. Selang variansi memakai distribusi chi-kuadrat dengan $n-1$ derajat kebebasan \parencite{sudjana2005metoda}. Pembanding variansi memakai persentil \textit{bootstrap} dari 20.000 pengambilan ulang $n$ pasangan responden dengan pengembalian. Seluruh tingkat kepercayaan diperlakukan sebagai tingkat kepercayaan nominal karena teknik non-probability sampling tidak menjamin keterwakilan populasi, sedangkan asumsi statistik juga perlu diperhitungkan.
 
 \subsection{Pengujian Rata-Rata}
 
-Uji Student-$t$ satu sampel membandingkan rata-rata $Y$ dengan tolok ukur hipotetis $\mu_0=14$ jam/7 hari, yang setara dengan dua jam per hari selama tujuh hari \parencite{hogg2019introduction,ross2020introduction}. Nilai ini digunakan sebagai skenario pembanding dan bukan standar akademik resmi. Pengujian memakai rata-rata dan galat baku yang sama dengan penaksiran parameter. Keputusan dari wilayah penolakan diperiksa kembali dengan membandingkan nilai-$p$ dengan taraf signifikansi.
+Uji Student-$t$ satu sampel menguji rata-rata populasi terhadap suatu nilai acuan \parencite{siregar2013parametrik}. Untuk rata-rata $Y$, penelitian ini memakai tolok ukur hipotetis $\mu_0=14$ jam/7 hari, setara dengan dua jam per hari. Pengujian memakai rata-rata dan galat baku yang sama dengan penaksiran parameter. Keputusan dari wilayah penolakan diperiksa kembali dengan membandingkan nilai-$p$ dengan taraf signifikansi.
 
 \subsection{Pembagian Kelompok dan Perbandingan Variansi}
 
-Median $X$ membatasi kelompok 1 ($X\leq \operatorname{median}(X)$) dan kelompok 2 ($X>\operatorname{median}(X)$). Rasio variansi $Y$ kelompok 1 terhadap kelompok 2 diuji dua arah dengan distribusi $F$. Uji Brown--Forsythe, yaitu uji Levene yang berpusat pada median, menggunakan simpangan mutlak dari median setiap kelompok sebagai pembanding yang lebih tahan terhadap penyimpangan dari normalitas \parencite{brown1974robust}.
+Median $X$ membatasi kelompok 1 ($X\leq \operatorname{median}(X)$) dan kelompok 2 ($X>\operatorname{median}(X)$). Rasio variansi $Y$ kelompok 1 terhadap kelompok 2 diuji dua arah dengan distribusi $F$ \parencite{sudjana2005metoda}. Sebagai pembanding yang lebih tahan terhadap penyimpangan dari normalitas, uji Brown--Forsythe menggunakan simpangan mutlak dari median setiap kelompok \parencite{sonjaya2025prasyarat}.
 
 \subsection{Regresi dan Diagnostik}
 
-Seluruh pasangan digunakan untuk membentuk garis kuadrat terkecil $\widehat Y=a+bX$. Korelasi Pearson dan $R^2$ merangkum hubungan linier sampel. Uji $t$ dua arah pada taraf 5\% menguji kemiringan populasi. Galat baku HC3 digunakan sebagai pembanding ketika variansi residual diduga tidak konstan \parencite{navidi2020statistics}.
+Seluruh pasangan digunakan untuk membentuk garis regresi kuadrat terkecil $\widehat Y=a+bX$ \parencite{kadir2022terapan}. Korelasi Pearson dan $R^2$ merangkum hubungan linier sampel. Uji $t$ dua arah pada taraf 5\% menguji kemiringan populasi. Galat baku HC3 digunakan sebagai pembanding ketika variansi residual diduga tidak konstan.
 
-Uji Shapiro--Wilk memeriksa normalitas kedua variabel, $Y$ per kelompok, dan residual. Uji Breusch--Pagan versi Koenker menilai homoskedastisitas. Uji RESET dengan galat baku HC3 memeriksa tambahan suku kuadrat dan kubik dari nilai taksiran. Jarak Cook, \textit{leverage}, dan residual terstudentisasi eksternal menandai pengamatan yang perlu diperiksa \parencite{ross2020introduction}. Analisis sensitivitas menghitung ulang model setelah mengecualikan pengamatan tertentu secara sementara. Independensi dinilai dari desain survei karena pengisian dilakukan per mahasiswa dan kemungkinan ketergantungan antarmahasiswa masih terbuka.
+Uji Shapiro--Wilk \parencite{sonjaya2025prasyarat} memeriksa normalitas kedua variabel, $Y$ per kelompok, dan residual. Uji Breusch--Pagan versi Koenker menilai homoskedastisitas. Uji RESET dengan galat baku HC3 memeriksa tambahan suku kuadrat dan kubik dari nilai taksiran. Jarak Cook, \textit{leverage}, dan residual terstudentisasi eksternal menandai pengamatan yang perlu diperiksa. Analisis sensitivitas menghitung ulang model setelah mengecualikan pengamatan tertentu secara sementara. Independensi dinilai dari desain survei karena pengisian dilakukan per mahasiswa dan kemungkinan ketergantungan antarmahasiswa masih terbuka.
 
 \addtocontents{toc}{\protect\addvspace{\baselineskip}}
 \chapter{HASIL DAN PEMBAHASAN}
@@ -416,11 +416,7 @@ Galat baku HC3 adalah akar elemen diagonal yang sesuai dengan koefisien. Untuk k
 
 \section*{Lampiran 3. Dokumentasi Survei}
 
-Survei menerima 108 jawaban pada 23 sampai 27 November 2026. Seluruh responden tercatat sebagai mahasiswa aktif dan menyetujui partisipasi.
-
-Dokumentasi visual pada lampiran memperlihatkan instrumen, jumlah jawaban, dan struktur rekap durasi yang digunakan untuk memeriksa sumber data. Gambar telah dipotong dan ditinjau agar tidak menampilkan nama, alamat surel, nomor induk, cap waktu, atau tautan yang dapat mengidentifikasi responden. Tautan pengisian tidak dicantumkan dalam laporan untuk membatasi penyebaran instrumen dan data sumber.
-
-\emph{Catatan privasi.} Tabel pasangan pada Lampiran 1 menggunakan ID berkode yang tidak memuat nama, alamat surel, atau nomor induk. Penyajian tingkat baris dipertahankan untuk memenuhi ketentuan data sampel; penggunaannya tetap dibatasi pada tujuan akademik laporan dan tidak boleh dipadankan dengan rekap beridentitas.
+Survei pada 23--27 November 2026 mencatat 108 jawaban dari mahasiswa aktif yang menyetujui partisipasi. Gambar telah dipotong untuk melindungi identitas responden.
 
 \begingroup
 \renewcommand{\thefigure}{A.\arabic{figure}}
@@ -431,29 +427,32 @@ Dokumentasi visual pada lampiran memperlihatkan instrumen, jumlah jawaban, dan s
 \begin{figure}[H]
   \centering
   \includegraphics[width=.72\linewidth]{gambar/figure/survei-formulir.png}
-  \caption{Tampilan awal formulir survei penggunaan waktu mahasiswa; informasi kontak responden tidak ditampilkan.}
+  \caption{Formulir survei penggunaan waktu mahasiswa.}
   \label{fig:survei_formulir}
 \end{figure}
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=.86\linewidth]{gambar/figure/survei-jumlah-jawaban.png}
-  \caption{Ringkasan survei yang mencatat 108 jawaban; nama akun dan tautan tidak ditampilkan.}
+  \caption{Ringkasan 108 jawaban survei.}
   \label{fig:survei_jumlah_jawaban}
 \end{figure}
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{gambar/figure/survei-rekap-durasi.png}
-  \caption{Cuplikan struktur rekap durasi dan kriteria responden setelah informasi identitas dipotong.}
+  \caption{Cuplikan rekap durasi dan kriteria responden.}
   \label{fig:survei_rekap_durasi}
 \end{figure}
 
 \endgroup
 
-\clearpage
+\section*{Lampiran 4. Kode Python Analisis Data}
+
+Kode Python untuk statistika deskriptif, analisis inferensial, dan pembuatan grafik tersedia di \href{https://github.com/pangestuanton/tubes-probstat/tree/main/analisis}{folder analisis di GitHub}.
+
 \section*{Lampiran 5. Uraian Perhitungan Manual}
 
-Berikut adalah detail perhitungan manual seluruh analisis statistik menggunakan spreadsheet formula aktif. Versi interaktif online dapat diakses melalui \href{https://docs.google.com/spreadsheets/d/1kVgdLIj_-gXLNl2cdVMHzG69isBWxyDweFN3o4UNQts/edit?usp=sharing}{Google Sheets}.
+Berikut adalah detail perhitungan manual seluruh analisis statistik menggunakan spreadsheet formula aktif. Versi interaktif online dapat diakses melalui \href{https://docs.google.com/spreadsheets/d/1kVgdLIj_-gXLNl2cdVMHzG69isBWxyDweFN3o4UNQts/edit?usp=sharing}{Google~Sheets}.
 
 \includepdf[pages=-,fitpaper=true,pagecommand={}]{lampiran/perhitungan-manual.pdf}

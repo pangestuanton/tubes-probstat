@@ -19,7 +19,11 @@
 *.xdv
 *.bbl-SAVE-ERROR
 *.bcf-SAVE-ERROR
-presentasi/__pycache__/
+
+# Python cache and local environments
+__pycache__/
+*.pyc
+.venv/
 
 # Arsip survei yang memuat identitas responden.
 /docs/* - Responden.csv
